@@ -10,11 +10,11 @@ none
 false
 DEBUG;TRACE
 C:\Users\Amir\source\repos\LibraryPRACTIC\App.xaml
-1219584333
+7-322865414
 2-1957146511
-13648313409
+18-1730983985
 181776020555
-MainWindow.xaml;
+AddEditBookWindow.xaml;AddEditReaderWindow.xaml;LoansWindow.xaml;LoginWindow.xaml;MainWindow.xaml;ReadersWindow.xaml;RegisterWindow.xaml;
 
-True
+False
 

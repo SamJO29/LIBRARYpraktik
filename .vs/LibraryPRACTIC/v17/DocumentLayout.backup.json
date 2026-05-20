@@ -3,6 +3,46 @@
   "WorkspaceRootPath": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\readerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:readerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\readerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:readerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\loanswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:loanswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\addeditreaderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:addeditreaderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\addeditbookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:addeditbookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\loanswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:loanswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\addeditreaderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:addeditreaderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,28 +51,8 @@
       "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:addeditbookwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\addeditreaderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:addeditreaderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\readerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:readerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\readerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:readerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\addeditbookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:addeditbookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
@@ -46,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -54,32 +74,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AddEditReaderWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditReaderWindow.xaml.cs",
-              "RelativeDocumentMoniker": "AddEditReaderWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditReaderWindow.xaml.cs",
-              "RelativeToolTip": "AddEditReaderWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-20T01:17:09.978Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AddEditReaderWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditReaderWindow.xaml",
-              "RelativeDocumentMoniker": "AddEditReaderWindow.xaml",
-              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditReaderWindow.xaml",
-              "RelativeToolTip": "AddEditReaderWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-20T01:16:37.631Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "ReadersWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\ReadersWindow.xaml.cs",
               "RelativeDocumentMoniker": "ReadersWindow.xaml.cs",
@@ -93,19 +88,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "AddEditBookWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml.cs",
-              "RelativeDocumentMoniker": "AddEditBookWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml.cs",
-              "RelativeToolTip": "AddEditBookWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-20T01:13:47.831Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "ReadersWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\ReadersWindow.xaml",
               "RelativeDocumentMoniker": "ReadersWindow.xaml",
@@ -117,7 +99,134 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-20T01:01:23.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoansWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\LoansWindow.xaml",
+              "RelativeDocumentMoniker": "LoansWindow.xaml",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\LoansWindow.xaml",
+              "RelativeToolTip": "LoansWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-20T01:19:06.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddEditBookWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AddEditBookWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml.cs",
+              "RelativeToolTip": "AddEditBookWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T01:13:47.831Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "AddEditBookWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml",
+              "RelativeDocumentMoniker": "AddEditBookWindow.xaml",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml",
+              "RelativeToolTip": "AddEditBookWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-20T01:13:25.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\LoginWindow.xaml",
+              "RelativeToolTip": "LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-20T01:20:28.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-20T01:20:03.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddEditReaderWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditReaderWindow.xaml",
+              "RelativeDocumentMoniker": "AddEditReaderWindow.xaml",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditReaderWindow.xaml",
+              "RelativeToolTip": "AddEditReaderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-20T01:16:37.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T01:19:57.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoansWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\LoansWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LoansWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\LoansWindow.xaml.cs",
+              "RelativeToolTip": "LoansWindow.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAkwGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T01:19:18.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddEditReaderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditReaderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AddEditReaderWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditReaderWindow.xaml.cs",
+              "RelativeToolTip": "AddEditReaderWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T01:17:09.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
@@ -125,34 +234,11 @@
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAALoAAAAAAAAAAAAkwN8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-20T01:01:20.744Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-20T01:01:20.744Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-20T01:01:23.798Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AddEditBookWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml",
-              "RelativeDocumentMoniker": "AddEditBookWindow.xaml",
-              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml",
-              "RelativeToolTip": "AddEditBookWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-20T01:13:25.394Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "Model1.edmx [Diagram1]",
               "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\Model1.edmx",
               "RelativeDocumentMoniker": "Model1.edmx",
@@ -160,10 +246,6 @@
               "RelativeToolTip": "Model1.edmx [Diagram1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
               "WhenOpened": "2026-05-20T01:06:41.468Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
             }
           ]
         }
