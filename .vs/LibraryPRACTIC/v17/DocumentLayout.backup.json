@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
-      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\addeditbookwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:addeditbookwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\addeditbookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:addeditbookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|c:\\users\\amir\\source\\repos\\librarypractic\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{883EA117-DF24-4CCD-AE9A-FD2B07AA675A}|LibraryPRACTIC.csproj|solutionrelative:model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,15 +38,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Model1.edmx [Diagram1]",
-              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\Model1.edmx",
-              "RelativeDocumentMoniker": "Model1.edmx",
-              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\Model1.edmx [Diagram1]",
-              "RelativeToolTip": "Model1.edmx [Diagram1]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
-              "WhenOpened": "2026-05-20T01:06:41.468Z",
-              "EditorCaption": " [Diagram1]"
+              "DocumentIndex": 2,
+              "Title": "AddEditBookWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AddEditBookWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml.cs",
+              "RelativeToolTip": "AddEditBookWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T01:13:47.831Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -54,16 +63,40 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAALoAAAAAAAAAAAAkwN8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-20T01:01:20.744Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddEditBookWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml",
+              "RelativeDocumentMoniker": "AddEditBookWindow.xaml",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\AddEditBookWindow.xaml",
+              "RelativeToolTip": "AddEditBookWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-20T01:13:25.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\Model1.edmx",
+              "RelativeDocumentMoniker": "Model1.edmx",
+              "ToolTip": "C:\\Users\\Amir\\source\\repos\\LibraryPRACTIC\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-05-20T01:06:41.468Z",
+              "EditorCaption": " [Diagram1]"
             },
             {
               "$type": "Bookmark",

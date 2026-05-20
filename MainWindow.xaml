@@ -1,12 +1,88 @@
 ﻿<Window x:Class="LibraryPRACTIC.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:LibraryPRACTIC"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        
+        Title="Библиотека - Учёт книг" Height="600" Width="1000"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="📚 Учёт книг в библиотеке" FontSize="22" FontWeight="Bold" 
+                   HorizontalAlignment="Center" Margin="0,0,0,15"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,0,10">
+            <TextBlock x:Name="lblUser" Text="" Margin="0,0,10,0" FontSize="12"/>
+            <Button x:Name="btnLogout" Content="Выход" Width="60" Height="25" Click="BtnLogout_Click"/>
+        </StackPanel>
+
+        <Border Grid.Row="2" BorderBrush="#CCCCCC" BorderThickness="1" Padding="10" Margin="0,0,0,10" Background="#F5F5F5">
+            <WrapPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,0,20,0">
+                    <TextBlock Text="Поиск:" VerticalAlignment="Center" Margin="5,0"/>
+                    <TextBox x:Name="txtSearch" Width="200" Margin="5"/>
+                    <Button x:Name="btnSearch" Content="🔍 Найти" Width="80" Margin="5" Click="BtnSearch_Click"/>
+                    <Button x:Name="btnClear" Content="Очистить" Width="80" Margin="5" Click="BtnClear_Click"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,20,0">
+                    <TextBlock Text="Сортировка:" VerticalAlignment="Center" Margin="5,0"/>
+                    <ComboBox x:Name="cmbSortBy" Width="160" SelectionChanged="CmbSortBy_SelectionChanged">
+                        <ComboBoxItem Content="По названию (А-Я)"/>
+                        <ComboBoxItem Content="По названию (Я-А)"/>
+                        <ComboBoxItem Content="По автору (А-Я)"/>
+                        <ComboBoxItem Content="По автору (Я-А)"/>
+                        <ComboBoxItem Content="По году (возрастание)"/>
+                        <ComboBoxItem Content="По году (убывание)"/>
+                    </ComboBox>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Фильтр:" VerticalAlignment="Center" Margin="5,0"/>
+                    <ComboBox x:Name="cmbGenreFilter" Width="120" SelectionChanged="CmbGenreFilter_SelectionChanged"/>
+                </StackPanel>
+            </WrapPanel>
+        </Border>
+
+        <WrapPanel Grid.Row="3" Margin="0,0,0,10">
+            <Button x:Name="btnAdd" Content="➕ Добавить книгу" Width="120" Height="35" Margin="5" 
+                    Background="#4CAF50" Foreground="White" Click="BtnAdd_Click"/>
+            <Button x:Name="btnEdit" Content="✏️ Редактировать" Width="120" Height="35" Margin="5" 
+                    Background="#2196F3" Foreground="White" Click="BtnEdit_Click"/>
+            <Button x:Name="btnDelete" Content="🗑️ Удалить" Width="100" Height="35" Margin="5" 
+                    Background="#f44336" Foreground="White" Click="BtnDelete_Click"/>
+            <Button x:Name="btnReaders" Content="👥 Читатели" Width="100" Height="35" Margin="5" 
+                    Background="#9C27B0" Foreground="White" Click="BtnReaders_Click"/>
+            <Button x:Name="btnLoans" Content="📖 Выдача" Width="100" Height="35" Margin="5" 
+                    Background="#FF9800" Foreground="White" Click="BtnLoans_Click"/>
+        </WrapPanel>
+
+        <DataGrid x:Name="dgBooks" Grid.Row="4" AutoGenerateColumns="False" 
+                  IsReadOnly="True" SelectionMode="Single" 
+                  AlternatingRowBackground="#F9F9F9" RowHeight="30" FontSize="13"
+                  CanUserAddRows="False" CanUserDeleteRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                <DataGridTextColumn Header="Название" Binding="{Binding Title}" Width="250"/>
+                <DataGridTextColumn Header="Автор" Binding="{Binding Author}" Width="180"/>
+                <DataGridTextColumn Header="ISBN" Binding="{Binding ISBN}" Width="120"/>
+                <DataGridTextColumn Header="Год" Binding="{Binding Year}" Width="70"/>
+                <DataGridTextColumn Header="Жанр" Binding="{Binding Genre}" Width="100"/>
+                <DataGridTextColumn Header="Всего" Binding="{Binding TotalCopies}" Width="70"/>
+                <DataGridTextColumn Header="Доступно" Binding="{Binding AvailableCopies}" Width="80"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StatusBar Grid.Row="5" Margin="0,5,0,0">
+            <StatusBarItem>
+                <TextBlock x:Name="lblStatus" Text="Готов"/>
+            </StatusBarItem>
+        </StatusBar>
     </Grid>
 </Window>
